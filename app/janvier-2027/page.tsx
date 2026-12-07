@@ -68,9 +68,9 @@ const formules = [
   },
   {
     nom: "All-in",
-    prix: "1'250.–",
-    unite: "pour toute inscription jusqu'au 4 décembre",
-    detail: "1'400.– ensuite · valeur réelle : 1'800.–",
+    prix: "1'400.–",
+    unite: "pour les deux jours",
+    detail: "Valeur réelle : 1'800.–",
     inclus: [
       "Les deux demi-journées de formation",
       "La nuit à l'hôtel avec le petit-déjeuner",
@@ -505,8 +505,8 @@ export default function FormationJanvier2027() {
                 Envie d&apos;être des nôtres ?
               </h2>
               <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-ink-soft">
-                Inscrivez-vous dès maintenant pour profiter du tarif All-in à
-                1&apos;250.– jusqu&apos;au 4 décembre.
+                Inscrivez-vous dès maintenant pour profiter de la formule
+                All-in à 1&apos;400.–.
               </p>
               <a
                 href={inscriptionHref}
